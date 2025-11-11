@@ -1,0 +1,172 @@
+/* //PROJECT GIT-COURSE (GITMO)
+//TRAINER MR IZZUDIN (TRAINER 2)
+open read css file; */
+body {
+  box-sizing: border-box;
+}
+
+nav>a {
+  padding: 5px 10px;
+  background-color: #fc0;
+  text-decoration: none;
+}
+
+nav>b {
+  padding: 5px 10px;
+  background-color: #f00;
+  text-decoration: none;
+}
+
+/* Buttons */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* === GLOBAL CORPORATE STYLE === */
+body {
+  font-family: "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f6f8fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* === HEADER === */
+header {
+  background-color: #003366;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 6px 0;
+  font-size: 1em;
+}
+
+/* === MAIN LAYOUT === */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+/* === FORM CARD === */
+.form-card {
+  background-color: #ffffff;
+  padding: 35px 45px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+  text-align: left;
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #003366;
+  font-size: 1.4em;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+/* === FORM ELEMENTS === */
+form label {
+  display: block;
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 5px;
+  font-size: 0.95em;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"],
+form input[type="time"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccd6f6;
+  border-radius: 5px;
+  font-size: 0.95em;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form input[type="date"]:focus,
+form input[type="time"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* === BUTTON === */
+form input[type="submit"] {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  background-color: #f0f3f9;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #555;
+  border-top: 1px solid #dce3f0;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 600px) {
+  .form-card {
+    padding: 25px 30px;
+  }
+
+  header h1 {
+    font-size: 1.4em;
+  }
+
+  form input[type="submit"] {
+    font-size: 0.95em;
+  }
+}
